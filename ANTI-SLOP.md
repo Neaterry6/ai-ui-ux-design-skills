@@ -37,3 +37,6 @@ Follow every rule in the skill, avoid every "Don't", and run the
 checklist before showing me the result. If a default AI pattern
 creeps in, name it and replace it with a deliberate decision.
 ```
+
+## Pick a real style
+After stripping AI signatures, load one style skill and commit to it: Paper & Print (paper-ui-foundations, notebook-and-ruled-lines, zine-design, risograph-print, collage-and-scrapbook…) or Style Systems (neo-brutalism, bento-grid-design, swiss-international-style, minimal-luxury…). A named style with rules beats 'make it modern' every time.

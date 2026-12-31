@@ -1,15 +1,17 @@
-# 🎨 AI UI/UX Design Skills — 60 skills that stop AI-slop websites
+# 🎨 AI UI/UX Design Skills — 96 skills that stop AI-slop websites
 
 Your website is screamin' AI but you won't notice it. Tiny subtitle with a long
 dash. Pulsing dots. Square buttons. White cards on soft shadows. Purple
 gradients. Centred hero, two buttons, three equal feature cards. Those are AI
 signatures, and visitors can smell them before they read one word.
 
-This repo wraps the fix into **60 focused skills**. Give one (or the mega
+This repo wraps the fix into **96 focused skills**. Give one (or the mega
 skill) to **Claude, ChatGPT or Cursor** before it builds, and your website
 stops looking generated.
 
-Anti-Slop (10) · Typography (5) · Layout (5) · Colour (5) · Components (8) · Motion (4) · Forms (3) · Page Types (8) · Mobile (3) · Accessibility (3) · Brand (4) · Process (2)
+New: **Paper & Print** skills (notebook, zine, riso, collage, stamps, tickets…) and **Style Systems** (brutalist, neo-brutalism, bento, Swiss, Bauhaus, Y2K, minimal luxury, dark academia…) so the AI builds in a real style instead of default slop.
+
+Anti-Slop (10) · Typography (5) · Layout (5) · Colour (5) · Components (8) · Motion (4) · Forms (3) · Page Types (8) · Mobile (3) · Accessibility (3) · Brand (4) · Process (2) · Paper & Print (18) · Style Systems (18)
 
 ## ⚡ Quick start
 
@@ -37,7 +39,7 @@ git clone https://github.com/Neaterry6/ai-ui-ux-design-skills
 4. Review with **Design Review Checklist** — squint test, signature test,
    content test, edge test, brand test.
 
-## 📚 The 60 skills
+## 📚 The 96 skills
 
 | # | Skill | Category | What it fixes |
 |---|-------|----------|---------------|
@@ -101,6 +103,43 @@ git clone https://github.com/Neaterry6/ai-ui-ux-design-skills
 | 58 | [Footer Design](skills/footer-design/SKILL.md) | Components | Footers that close the page with intent |
 | 59 | [Design Review Checklist](skills/design-review-checklist/SKILL.md) | Process | Review AI output like a design director |
 | 60 | [Prompting AI For Design](skills/prompting-ai-for-design/SKILL.md) | Process | Brief AI like a designer, not a slot machine |
+
+| 61 | [Paper UI Foundations](skills/paper-ui-foundations/SKILL.md) | Paper & Print | Design interfaces that feel like real paper, not a texture filter |
+| 62 | [Paper Texture & Grain](skills/paper-texture-and-grain/SKILL.md) | Paper & Print | Grain that reads as material, not noise overlay |
+| 63 | [Notebook & Ruled Lines](skills/notebook-and-ruled-lines/SKILL.md) | Paper & Print | Ruled, grid and dotted paper as layout structure |
+| 64 | [Sketch & Hand-Drawn](skills/sketch-and-hand-drawn/SKILL.md) | Paper & Print | Hand-drawn lines, arrows and boxes with intent |
+| 65 | [Editorial Print Layout](skills/editorial-print-layout/SKILL.md) | Paper & Print | Magazine/newspaper layout: columns, folios, pull quotes |
+| 66 | [Zine Design](skills/zine-design/SKILL.md) | Paper & Print | DIY zine energy: cut, paste, photocopy, shout |
+| 67 | [Risograph Print](skills/risograph-print/SKILL.md) | Paper & Print | Riso inks: fluorescent spot colours, misregistration, grain |
+| 68 | [Collage & Scrapbook](skills/collage-and-scrapbook/SKILL.md) | Paper & Print | Cut-out photos, clippings and layers that tell a story |
+| 69 | [Stickers & Tape](skills/stickers-and-tape/SKILL.md) | Paper & Print | Washi tape, sticker badges and labels as UI accents |
+| 70 | [Torn Edges & Cutouts](skills/torn-edges-and-cutouts/SKILL.md) | Paper & Print | Torn paper dividers and cut-out shapes |
+| 71 | [Ink Stamps & Seals](skills/ink-stamps-and-seals/SKILL.md) | Paper & Print | Rubber stamps, postmarks and wax seals for status |
+| 72 | [Handwriting & Annotations](skills/handwriting-and-annotations/SKILL.md) | Paper & Print | Margin notes, underlines and circled words |
+| 73 | [Polaroid & Photo Prints](skills/polaroid-and-photo-prints/SKILL.md) | Paper & Print | Instant-photo frames with handwritten captions |
+| 74 | [Ticket & Receipt UI](skills/ticket-and-receipt-ui/SKILL.md) | Paper & Print | Perforated tickets, receipts and boarding passes |
+| 75 | [Index Cards & Sticky Notes](skills/index-cards-and-sticky-notes/SKILL.md) | Paper & Print | Cards and sticky notes as thinking tools |
+| 76 | [Letterpress & Emboss](skills/letterpress-and-emboss/SKILL.md) | Paper & Print | Pressed type, deboss and foil for premium print feel |
+| 77 | [Origami & Folded Paper](skills/origami-and-folded-paper/SKILL.md) | Paper & Print | Folds, creases and paper planes with geometry |
+| 78 | [Doodles & Margin Art](skills/doodles-and-margin-art/SKILL.md) | Paper & Print | Small drawings that make pages feel inhabited |
+| 79 | [Brutalist Web](skills/brutalist-web/SKILL.md) | Style Systems | Raw structure, exposed grid, honest materials |
+| 80 | [Neo-Brutalism](skills/neo-brutalism/SKILL.md) | Style Systems | Bold borders, hard shadows, candy colour, confidence |
+| 81 | [Glassmorphism Done Right](skills/glassmorphism-done-right/SKILL.md) | Style Systems | Frosted layers over real imagery, with contrast |
+| 82 | [Claymorphism](skills/claymorphism/SKILL.md) | Style Systems | Soft inflated clay shapes, friendly and tactile |
+| 83 | [Neumorphism Done Right](skills/neumorphism-done-right/SKILL.md) | Style Systems | Soft extruded surfaces with accessible contrast |
+| 84 | [Bento Grid Design](skills/bento-grid-design/SKILL.md) | Style Systems | Modular tiles of varied size telling one story |
+| 85 | [Swiss International Style](skills/swiss-international-style/SKILL.md) | Style Systems | Grid, grotesque type, red/black/white discipline |
+| 86 | [Bauhaus Design](skills/bauhaus-design/SKILL.md) | Style Systems | Primary colour, geometry, form follows function |
+| 87 | [Y2K Aesthetic](skills/y2k-aesthetic/SKILL.md) | Style Systems | Chrome, bubbles, techno optimism — controlled |
+| 88 | [Retro & Vintage Web](skills/retro-vintage-web/SKILL.md) | Style Systems | Era-specific retro: 70s, 80s, 90s done with research |
+| 89 | [Minimal Luxury](skills/minimal-luxury/SKILL.md) | Style Systems | Quiet expensive: space, serif, restraint |
+| 90 | [Dark Academia](skills/dark-academia/SKILL.md) | Style Systems | Libraries, ink, parchment, classical type |
+| 91 | [Cottagecore UI](skills/cottagecore-ui/SKILL.md) | Style Systems | Soft rural warmth: linen, botanical, hand-made |
+| 92 | [Cyberpunk, Tasteful](skills/cyberpunk-tasteful/SKILL.md) | Style Systems | Neon and tech grit without the gaming clichés |
+| 93 | [Art Deco UI](skills/art-deco-ui/SKILL.md) | Style Systems | Geometry, gold, symmetry, jazz-age glamour |
+| 94 | [Memphis Design](skills/memphis-design/SKILL.md) | Style Systems | 80s postmodern pattern: squiggles, terrazzo, bold clash |
+| 95 | [Modern Skeuomorphism](skills/skeuomorphism-modern/SKILL.md) | Style Systems | Real materials where they teach the interface |
+| 96 | [Maximalism With Control](skills/maximalism-with-control/SKILL.md) | Style Systems | More is more — with a system underneath |
 
 ## License
 MIT — use them in your projects, share them, remix them.
